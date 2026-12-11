@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>COLLATERAL — Pawnshop Pinball</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050403;
+        overflow: hidden;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      #table {
+        display: block;
+        width: min(100vw, calc(100vh * 16 / 9));
+        height: min(100vh, calc(100vw * 9 / 16));
+        background: #050403;
+        box-shadow: 0 0 60px rgba(0, 0, 0, 0.9);
+        cursor: crosshair;
+        touch-action: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="table" width="1280" height="720" aria-label="COLLATERAL, a pawnshop pinball table"></canvas>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
