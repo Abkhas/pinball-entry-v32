@@ -1,0 +1,517 @@
+{
+  "game": "COLLATERAL — Pawnshop Pinball",
+  "title": "COLLATERAL — Pawnshop Pinball",
+  "url": "http://127.0.0.1:8080/index.html",
+  "seed": "0xc011a7",
+  "seedNote": "game/src/render.js: makeRng(0xc011a7) seeds table decoration; gameplay is live real-time physics",
+  "viewport": "1280x720 (canvas exactly 1280x720, deviceScaleFactor 1)",
+  "oneContinuousSession": true,
+  "startedAt": "2026-12-11T07:05:25.775Z",
+  "endedAt": "2026-12-11T07:06:26.472Z",
+  "durationMs": 60697,
+  "browser": "desktop Chrome via Playwright (channel=chrome)",
+  "shots": [
+    {
+      "name": "1-live-table.jpg",
+      "why": "launch, first appraisal fees, top-tier pledge tagged and its interest window open",
+      "capturedAtMs": 8776,
+      "capturedAt": "2026-12-11T07:05:34.551Z",
+      "state": {
+        "phase": "play",
+        "scoreCents": 200000,
+        "score": 2000,
+        "ball": {
+          "x": 518.4185661600001,
+          "y": 120.40473178866667,
+          "speed": 196.54227080759713,
+          "inPlay": true,
+          "held": false,
+          "ramp": false
+        },
+        "active": 3,
+        "lotRung": 0,
+        "charge": 0,
+        "tilt": 0,
+        "objects": [
+          {
+            "name": "SIGNET RING",
+            "status": "idle",
+            "face": 12000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "VELVET TENOR",
+            "status": "live",
+            "face": 24000,
+            "payoff": 1224000,
+            "periods": 0,
+            "net": 1176000,
+            "tagAgeMs": 3488.199999999255
+          },
+          {
+            "name": "BRASS ORRERY",
+            "status": "idle",
+            "face": 36000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "OPAL RELIQUARY",
+            "status": "live",
+            "face": 48000,
+            "payoff": 2448000,
+            "periods": 0,
+            "net": 2352000,
+            "tagAgeMs": 4736.199999999255
+          },
+          {
+            "name": "SILK CANVAS",
+            "status": "idle",
+            "face": 60000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "SUNKEN CROWN",
+            "status": "idle",
+            "face": 120000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          }
+        ],
+        "receipt": null,
+        "events": [
+          {
+            "title": "APPRAISAL FEE",
+            "sub": "+$250.00 · APPRAISE",
+            "at": 8460.10000000149,
+            "until": 10560.10000000149,
+            "tone": "brass"
+          },
+          {
+            "title": "VAULT RAMP",
+            "sub": "+$1,500.00 CARRIED OVERHEAD",
+            "at": 9392,
+            "until": 11492,
+            "tone": "brass"
+          }
+        ],
+        "lastEvent": "VAULT RAMP +$1,500.00"
+      }
+    },
+    {
+      "name": "2-interest-running.jpg",
+      "why": "pledge carried through two interest periods while ramps and bumpers pay fees",
+      "capturedAtMs": 44148,
+      "capturedAt": "2026-12-11T07:06:09.923Z",
+      "state": {
+        "phase": "play",
+        "scoreCents": 4100000,
+        "score": 41000,
+        "ball": {
+          "x": 161.72086523617426,
+          "y": 115.23750793170264,
+          "speed": 473.9404979988361,
+          "inPlay": true,
+          "held": false,
+          "ramp": false
+        },
+        "active": 3,
+        "lotRung": 0,
+        "charge": 0,
+        "tilt": 0,
+        "objects": [
+          {
+            "name": "SIGNET RING",
+            "status": "idle",
+            "face": 12000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "VELVET TENOR",
+            "status": "live",
+            "face": 24000,
+            "payoff": 1555200,
+            "periods": 1,
+            "net": 844800,
+            "tagAgeMs": 38871.5
+          },
+          {
+            "name": "BRASS ORRERY",
+            "status": "idle",
+            "face": 36000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "OPAL RELIQUARY",
+            "status": "live",
+            "face": 48000,
+            "payoff": 3359232,
+            "periods": 2,
+            "net": 1440768,
+            "tagAgeMs": 40119.5
+          },
+          {
+            "name": "SILK CANVAS",
+            "status": "idle",
+            "face": 60000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "SUNKEN CROWN",
+            "status": "idle",
+            "face": 120000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          }
+        ],
+        "receipt": null,
+        "events": [
+          {
+            "title": "APPRAISAL FEE",
+            "sub": "+$250.00 · APPRAISE",
+            "at": 44393.900000002235,
+            "until": 46493.900000002235,
+            "tone": "brass"
+          },
+          {
+            "title": "APPRAISAL FEE",
+            "sub": "+$250.00 · APPRAISE",
+            "at": 44424.800000000745,
+            "until": 46524.800000000745,
+            "tone": "brass"
+          }
+        ],
+        "lastEvent": "APPRAISE +$250.00"
+      }
+    },
+    {
+      "name": "3-settled-book.jpg",
+      "why": "settlement booked, broker book grown by the hammer; run still live",
+      "capturedAtMs": 59188,
+      "capturedAt": "2026-12-11T07:06:24.963Z",
+      "state": {
+        "phase": "play",
+        "scoreCents": 8270768,
+        "score": 82707.68,
+        "ball": {
+          "x": 328.85067781570285,
+          "y": 142.74262522651338,
+          "speed": 309.3811357852885,
+          "inPlay": true,
+          "held": false,
+          "ramp": false
+        },
+        "active": -1,
+        "lotRung": 0,
+        "charge": 0,
+        "tilt": 0,
+        "objects": [
+          {
+            "name": "SIGNET RING",
+            "status": "idle",
+            "face": 12000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "VELVET TENOR",
+            "status": "hammered",
+            "face": 24000,
+            "payoff": null,
+            "periods": null,
+            "net": 1080000,
+            "tagAgeMs": null
+          },
+          {
+            "name": "BRASS ORRERY",
+            "status": "idle",
+            "face": 36000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "OPAL RELIQUARY",
+            "status": "redeemed",
+            "face": 48000,
+            "payoff": null,
+            "periods": null,
+            "net": 1440768,
+            "tagAgeMs": null
+          },
+          {
+            "name": "SILK CANVAS",
+            "status": "idle",
+            "face": 60000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "SUNKEN CROWN",
+            "status": "idle",
+            "face": 120000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          }
+        ],
+        "receipt": null,
+        "events": [
+          {
+            "title": "APPRAISAL FEE",
+            "sub": "+$250.00 · APPRAISE",
+            "at": 58748.900000002235,
+            "until": 60848.900000002235,
+            "tone": "brass"
+          },
+          {
+            "title": "LEDGER RAMP",
+            "sub": "+$750.00 CARRIED OVERHEAD",
+            "at": 59712.70000000298,
+            "until": 61812.70000000298,
+            "tone": "brass"
+          }
+        ],
+        "lastEvent": "LEDGER RAMP +$750.00"
+      }
+    },
+    {
+      "name": "4-receipt.jpg",
+      "why": "settlement receipt: GAME SCORE against the proof ledger",
+      "capturedAtMs": 60205,
+      "capturedAt": "2026-12-11T07:06:25.980Z",
+      "state": {
+        "phase": "receipt",
+        "scoreCents": 8541768,
+        "score": 85417.68,
+        "ball": {
+          "x": 375.0877768328243,
+          "y": 145.798638943906,
+          "speed": 538.5831215856647,
+          "inPlay": true,
+          "held": false,
+          "ramp": false
+        },
+        "active": -1,
+        "lotRung": 0,
+        "charge": 0,
+        "tilt": 0,
+        "objects": [
+          {
+            "name": "SIGNET RING",
+            "status": "idle",
+            "face": 12000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "VELVET TENOR",
+            "status": "hammered",
+            "face": 24000,
+            "payoff": null,
+            "periods": null,
+            "net": 1080000,
+            "tagAgeMs": null
+          },
+          {
+            "name": "BRASS ORRERY",
+            "status": "idle",
+            "face": 36000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "OPAL RELIQUARY",
+            "status": "redeemed",
+            "face": 48000,
+            "payoff": null,
+            "periods": null,
+            "net": 1440768,
+            "tagAgeMs": null
+          },
+          {
+            "name": "SILK CANVAS",
+            "status": "idle",
+            "face": 60000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          },
+          {
+            "name": "SUNKEN CROWN",
+            "status": "idle",
+            "face": 120000,
+            "payoff": null,
+            "periods": null,
+            "net": 0,
+            "tagAgeMs": null
+          }
+        ],
+        "receipt": {
+          "scoreCents": 8541768,
+          "totalCents": 8541768,
+          "balanced": true,
+          "items": 4,
+          "ref": {
+            "name": "VELVET TENOR",
+            "face": 2400000,
+            "advance": 1440000,
+            "periods": 3,
+            "cost": 1813985,
+            "net": 586015,
+            "real": false
+          },
+          "rows": [
+            {
+              "rank": 1,
+              "name": "M. VOSS · ESTATE",
+              "cents": 64000000,
+              "you": false
+            },
+            {
+              "rank": 2,
+              "name": "YOU · THIS ESTATE",
+              "cents": 8541768,
+              "you": true
+            },
+            {
+              "rank": 3,
+              "name": "THE WIDOW HALL",
+              "cents": 6150073,
+              "you": false
+            },
+            {
+              "rank": 4,
+              "name": "KESTREL & CO.",
+              "cents": 4100049,
+              "you": false
+            }
+          ],
+          "gap": 55458232
+        },
+        "events": [
+          {
+            "title": "LEDGER RAMP",
+            "sub": "+$750.00 CARRIED OVERHEAD",
+            "at": 59712.70000000298,
+            "until": 61812.70000000298,
+            "tone": "brass"
+          },
+          {
+            "title": "APPRAISAL FEE",
+            "sub": "+$250.00 · APPRAISE",
+            "at": 59878.900000002235,
+            "until": 61978.900000002235,
+            "tone": "brass"
+          }
+        ],
+        "lastEvent": "SHOP CLOSED · $85,417.68"
+      }
+    }
+  ],
+  "lineage": {
+    "scores": [
+      2000,
+      41000,
+      82707.68,
+      85417.68
+    ],
+    "rising": true,
+    "lotRungs": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "actions": {
+      "redeem": true,
+      "hammer": true,
+      "redeemAt": 44448,
+      "hammerAt": 52464
+    },
+    "statuses": [
+      [
+        "SIGNET RING:idle",
+        "VELVET TENOR:live p0",
+        "BRASS ORRERY:idle",
+        "OPAL RELIQUARY:live p0",
+        "SILK CANVAS:idle",
+        "SUNKEN CROWN:idle"
+      ],
+      [
+        "SIGNET RING:idle",
+        "VELVET TENOR:live p1",
+        "BRASS ORRERY:idle",
+        "OPAL RELIQUARY:live p2",
+        "SILK CANVAS:idle",
+        "SUNKEN CROWN:idle"
+      ],
+      [
+        "SIGNET RING:idle",
+        "VELVET TENOR:hammered",
+        "BRASS ORRERY:idle",
+        "OPAL RELIQUARY:redeemed",
+        "SILK CANVAS:idle",
+        "SUNKEN CROWN:idle"
+      ],
+      [
+        "SIGNET RING:idle",
+        "VELVET TENOR:hammered",
+        "BRASS ORRERY:idle",
+        "OPAL RELIQUARY:redeemed",
+        "SILK CANVAS:idle",
+        "SUNKEN CROWN:idle"
+      ]
+    ]
+  },
+  "receipt": {
+    "scoreCents": 8541768,
+    "totalCents": 8541768,
+    "balanced": true,
+    "itemsCount": 4,
+    "ref": {
+      "name": "VELVET TENOR",
+      "face": 2400000,
+      "advance": 1440000,
+      "periods": 3,
+      "cost": 1813985,
+      "net": 586015,
+      "real": false
+    },
+    "gapCents": 55458232,
+    "exact": true
+  },
+  "consoleProblems": []
+}
